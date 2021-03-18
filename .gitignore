@@ -1,0 +1,12 @@
+# macOS artifacts
+.DS_Store
+
+# random notes and guides
+AGENTS.md
+
+# temp files
+*.log
+*.tmp
+
+# tooling
+node_modules/
