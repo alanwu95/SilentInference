@@ -1,0 +1,10 @@
+session:
+  focus_length: 25
+  break_length: 5
+  mood: steady
+  tags:
+    - experimental
+    - journal
+notifications:
+  enable: true
+  lead_in: "Time to capture a quick pulse"
